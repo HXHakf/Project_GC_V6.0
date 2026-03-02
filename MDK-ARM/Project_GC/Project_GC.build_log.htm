@@ -1,0 +1,165 @@
+<html>
+<body>
+<pre>
+<h1>礦ision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: μVision V5.39.0.0
+Copyright (C) 2023 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: q nzh, qq, LIC=ATTQ1-C96YD-QD6KD-833DM-JQC6W-IV021
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.39.0.0
+Toolchain Path:  D:\keil5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.39.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      CMSIS_AGDI.dll V1.33.16.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+D:\桌面\Project_GC_V6.0\MDK-ARM\Project_GC.uvprojx
+Project File Date:  09/06/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\keil5\ARM\ARMCC\Bin'
+Build target 'Project_GC'
+compiling fifo.c...
+compiling dev_Servo.c...
+compiling protocol.c...
+compiling drv_Servo.c...
+compiling gpio.c...
+compiling Emm_V5.c...
+compiling LobotServoController.c...
+compiling usart.c...
+compiling stm32f4xx_it.c...
+compiling Uart_Callback_Handle.c...
+..\User\Build\Callback_Handle\Uart_Callback_Handle.c(10): warning:  #550-D: variable "STP_Data_N"  was set but never used
+  static uint8_t STP_Data_N = 0;
+..\User\Build\Callback_Handle\Uart_Callback_Handle.c(11): warning:  #550-D: variable "STP_Data_Num"  was set but never used
+  static uint8_t STP_Data_Num = 0;
+..\User\Build\Callback_Handle\Uart_Callback_Handle.c: 2 warnings, 0 errors
+compiling mypid.c...
+..\User\Devices\pid\mypid.c(89): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	if(error<0.1&&error>-0.1) error=0.0;
+..\User\Devices\pid\mypid.c: 1 warning, 0 errors
+compiling oled.c...
+..\User\Devices\OLED\oled.c(45): warning:  #188-D: enumerated type mixed with another type
+  	OLED_SDA_Set();
+..\User\Devices\OLED\oled.c(46): warning:  #188-D: enumerated type mixed with another type
+  	OLED_SCL_Set();
+..\User\Devices\OLED\oled.c(48): warning:  #188-D: enumerated type mixed with another type
+  	OLED_SDA_Clr();
+..\User\Devices\OLED\oled.c(50): warning:  #188-D: enumerated type mixed with another type
+  	OLED_SCL_Clr();
+..\User\Devices\OLED\oled.c(57): warning:  #188-D: enumerated type mixed with another type
+  	OLED_SDA_Clr();
+..\User\Devices\OLED\oled.c(58): warning:  #188-D: enumerated type mixed with another type
+  	OLED_SCL_Set();
+..\User\Devices\OLED\oled.c(60): warning:  #188-D: enumerated type mixed with another type
+  	OLED_SDA_Set();
+..\User\Devices\OLED\oled.c(66): warning:  #188-D: enumerated type mixed with another type
+  	OLED_SDA_Set();
+..\User\Devices\OLED\oled.c(68): warning:  #188-D: enumerated type mixed with another type
+  	OLED_SCL_Set();
+..\User\Devices\OLED\oled.c(70): warning:  #188-D: enumerated type mixed with another type
+  	OLED_SCL_Clr();
+..\User\Devices\OLED\oled.c(82): warning:  #188-D: enumerated type mixed with another type
+  			OLED_SDA_Set();
+..\User\Devices\OLED\oled.c(86): warning:  #188-D: enumerated type mixed with another type
+  			OLED_SDA_Clr();
+..\User\Devices\OLED\oled.c(89): warning:  #188-D: enumerated type mixed with another type
+  		OLED_SCL_Set();
+..\User\Devices\OLED\oled.c(91): warning:  #188-D: enumerated type mixed with another type
+  		OLED_SCL_Clr();//将时钟信号设置为低电平
+..\User\Devices\OLED\oled.c: 14 warnings, 0 errors
+compiling tim.c...
+compiling main.c...
+../Core/Src/main.c(138): warning:  #223-D: function "STP_Pos_Read_Thread_Create" declared implicitly
+  	STP_Pos_Read_Thread_Create();
+../Core/Src/main.c: 1 warning, 0 errors
+compiling MTF-01.c...
+..\User\Devices\MTF-01\MTF-01.c(54): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		STP_CAR.Px = kalmanFilter_A(STP_CAR.Alt_c / 100.0 * MTFXX->Flow_x);
+..\User\Devices\MTF-01\MTF-01.c(57): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		STP_CAR.Py = -1 * kalmanFilter_B(STP_CAR.Alt_c / 100.0 * MTFXX->Flow_y);
+..\User\Devices\MTF-01\MTF-01.c: 2 warnings, 0 errors
+compiling stm32f4xx_hal_msp.c...
+compiling k230.c...
+compiling STEPER.c...
+compiling User_Semaphore.c...
+compiling Servo_Thread.c...
+compiling Wit_Thread.c...
+compiling Wit_Handle.c...
+compiling Vision_Thread.c...
+..\User\Threads\Vision_Thread.c(29): warning:  #68-D: integer conversion resulted in a change of sign
+  	VIS_MES.Color_List[3] = '+' - 48;
+..\User\Threads\Vision_Thread.c(14): warning:  #177-D: variable "Color_Rank"  was declared but never referenced
+  	uint8_t Color_Rank[3] ={0x01, 0x02, 0x04};	
+..\User\Threads\Vision_Thread.c(15): warning:  #177-D: variable "wit_str"  was declared but never referenced
+  	uint8_t wit_str[30];
+..\User\Threads\Vision_Thread.c(16): warning:  #177-D: variable "Pos_X_Print"  was declared but never referenced
+  	uint8_t Pos_X_Print[10];
+..\User\Threads\Vision_Thread.c(17): warning:  #177-D: variable "Pos_Y_Print"  was declared but never referenced
+  	uint8_t Pos_Y_Print[10];
+..\User\Threads\Vision_Thread.c(18): warning:  #177-D: variable "Pos_Yaw_Print"  was declared but never referenced
+  	uint8_t Pos_Yaw_Print[10];
+..\User\Threads\Vision_Thread.c(19): warning:  #177-D: variable "Pos_X_Ex_Print"  was declared but never referenced
+  	uint8_t Pos_X_Ex_Print[10];
+..\User\Threads\Vision_Thread.c(20): warning:  #177-D: variable "Pos_Y_Ex_Print"  was declared but never referenced
+  	uint8_t Pos_Y_Ex_Print[10];
+..\User\Threads\Vision_Thread.c(21): warning:  #177-D: variable "Px_Print"  was declared but never referenced
+  	uint8_t Px_Print[10];
+..\User\Threads\Vision_Thread.c(22): warning:  #177-D: variable "Py_Print"  was declared but never referenced
+  	uint8_t Py_Print[10];
+..\User\Threads\Vision_Thread.c(23): warning:  #177-D: variable "Alt_c_Print"  was declared but never referenced
+  	uint8_t Alt_c_Print[10];
+..\User\Threads\Vision_Thread.c: 11 warnings, 0 errors
+compiling StepMotor_Thread.c...
+compiling Pid_Thread.c...
+..\User\Threads\Pid_Thread.c(12): warning:  #177-D: variable "Yaw"  was declared but never referenced
+  	int Yaw;
+..\User\Threads\Pid_Thread.c(13): warning:  #177-D: variable "Pos_X"  was declared but never referenced
+  	int Pos_X;
+..\User\Threads\Pid_Thread.c: 2 warnings, 0 errors
+compiling Y_Plot.c...
+compiling board.c...
+compiling MTF01_Thread.c...
+compiling Start_Thread.c...
+..\User\Threads\Start_Thread.c(775): warning:  #177-D: variable "Count"  was declared but never referenced
+  	uint8_t Count = 0;
+..\User\Threads\Start_Thread.c: 1 warning, 0 errors
+linking...
+Program Size: Code=40916 RO-data=4948 RW-data=864 ZI-data=20144  
+FromELF: creating hex file...
+"Project_GC\Project_GC.axf" - 0 Error(s), 34 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.9.0.pack
+                ARM::CMSIS@5.9.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.6.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.2.17.1.pack
+                Keil::STM32F4xx_DFP@2.17.1
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_Project_GC
+  D:/keil5/Packs/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+  D:/keil5/Packs/Keil/STM32F4xx_DFP/2.17.1/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE@5.6.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:20
+</pre>
+</body>
+</html>
